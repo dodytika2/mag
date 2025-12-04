@@ -1,0 +1,52 @@
+#include <iostream>
+using namespace std; 
+
+int main() {
+  double mag;
+    
+    std::cout << "What is the earthquakes current magnitude?: " << std::endl;
+    cin >> mag;
+    
+    string descriptor;
+    
+    if (mag < 2.0) {
+        descriptor =  "Micro";
+        
+    }
+    else if (mag < 3.0 ) {
+        descriptor = "Very minor";
+        
+    }
+    else if (mag < 4.0) {
+        descriptor = "Minor";
+        
+    }
+    else if (mag < 5.0) {
+        descriptor = "Light";
+        
+    }
+    else if (mag < 6.0) {
+        descriptor = "Moderate";
+        
+    }
+    else if (mag < 7.0) {
+        descriptor = "Strong";
+        
+    }
+    else if (mag < 8.0) {
+        descriptor = "Major";
+        
+    }
+    else if (mag < 9.0 ) {
+        descriptor = "Great";
+        
+    }
+    else if (mag < 10.0) {
+        descriptor = "meteoric";
+        
+    }
+    
+    std::cout << "A magnitude of " << mag << " means that the earthquake is at a level of " << descriptor <<"."  << std::endl;
+
+    return 0;
+}
